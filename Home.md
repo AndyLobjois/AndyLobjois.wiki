@@ -2,9 +2,10 @@
 > *Page Under Construction !*
 
 # Process
-1. We discuss about details and how I can deliver what you are looking for. First contact on Twitter/X, discussion on Discord text or vocal.
-2. I send an estimate with everything detailed, if we agreed upon these terms then I send you an invoice.
-3. Project start once the payement is done.
+1. First contact on [Twitter/X](https://twitter.com/andyhellgrim), you are added to my waiting list.
+1. When it's your turn, we discuss on Discord (text or vocal) about details and how I can deliver what you are looking for.
+1. I send an estimate with everything detailed, if we agreed upon these terms then I send you an invoice.
+1. Project start once the payment is done.
 
 
 # Prices Sheet
