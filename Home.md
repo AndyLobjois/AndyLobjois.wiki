@@ -6,6 +6,8 @@
 1. When it's your turn, we discuss on Discord (text or vocal) about details and how I can deliver what you are looking for.
 1. I send an estimate with everything detailed, if we agreed upon these terms then I send you an invoice.
 1. Project start once the payment is done.
+1. During the project, I may ask your approval for some details.
+1. Once it's done, I delivered !
 
 
 # Prices Sheet
